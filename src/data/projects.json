@@ -2,7 +2,7 @@
   {
     "id": "animecraft",
     "title": "AnimeCraft",
-    "cover": "images/projects/animecraft.webp",
+    "cover": "images/projects/animecraft-home.webp",
     "stack": [
       "React",
       "TypeScript",
