@@ -1,0 +1,52 @@
+[
+  {
+    "company": "CINTE Colombia",
+    "role": "React Native Developer",
+    "start": "2025-06",
+    "end": "2025-09",
+    "description": {
+      "es": "Optimizé el rendimiento de aplicaciones móviles, logrando hasta un 50 % de reducción en los tiempos de carga y una experiencia de usuario mucho más fluida y atractiva.",
+      "en": "Optimized the performance of mobile applications, achieving up to a 50% improvement in loading speed and overall user experience."
+    }
+  },
+  {
+    "company": "SoftwareOne",
+    "role": "React Native Developer / Flutter Developer",
+    "start": "2022-03",
+    "end": "2023-12",
+    "description": {
+      "en": "Worked on national and international projects using React Native and Flutter to develop high-performance mobile applications. Implemented Redux and Flutter Bloc for efficient state management, adhering to SOLID principles to ensure clean, scalable, and maintainable code.",
+      "es": "Participé en proyectos nacionales e internacionales utilizando React Native y Flutter para desarrollar aplicaciones móviles de alto rendimiento. Implementé Redux y Flutter Bloc para una gestión eficiente del estado, aplicando los principios SOLID para garantizar un código limpio, escalable y fácil de mantener."
+    }
+  },
+  {
+    "company": "Programate S.A",
+    "role": "React Native Developer",
+    "start": "2021-09",
+    "end": "2021-11",
+    "description": {
+      "es": "Desarrollo de Aplicaciones Móviles: Diseño y desarrollo de apps móviles de alto rendimiento, optimizadas para distintas plataformas y dispositivos.\nImplementación Personalizada: Creación de soluciones a la medida según las necesidades del cliente y las guías de diseño, garantizando coherencia visual y satisfacción del usuario final.\nMantenimiento y Optimización: Actualización continua, corrección de errores y mejora del rendimiento para asegurar experiencias fluidas y estables.\nAnálisis de Requerimientos: Identificación y comprensión profunda de los objetivos del cliente para transformar sus necesidades en soluciones efectivas y escalables.",
+      "en": "Mobile App Development: Design and development of high-performance mobile apps optimized for multiple platforms and devices.\nCustomized Implementation: Building tailored solutions based on client requirements and design guidelines, ensuring visual consistency and user satisfaction.\nMaintenance and Optimization: Continuous updates, bug fixing, and performance improvements to deliver smooth and stable user experiences.\nRequirements Analysis: Deep understanding of client goals to transform business needs into effective, scalable solutions."
+    }
+  },
+  {
+    "company": "Systemico",
+    "role": "React Native Developer",
+    "start": "2020-12",
+    "end": "2021-08",
+    "description": {
+      "es": "Desarrollé componentes flexibles y reutilizables para mejorar la eficiencia y el mantenimiento en proyectos móviles. Colaboré estrechamente con los equipos de diseño y UX para aplicar las mejores prácticas y garantizar una experiencia de usuario fluida y de alta calidad. Lideré rediseños de aplicaciones móviles para mejorar la usabilidad e incorporar funciones innovadoras que elevaron los estándares del producto.",
+      "en": "Reusable and Custom Component Development: Created flexible, reusable components for mobile apps, ensuring efficiency across projects. Collaboration with Design and UX Teams: Worked closely with design and UX teams to implement best practices, ensuring an exceptional user experience.Mobile App Redesign: Redesigned existing mobile apps to enhance user experience and usability, incorporating innovations that raised quality standards."
+    }
+  },
+  {
+    "company": "Freelancer",
+    "role": "React Native Developer",
+    "start": "2019-09",
+    "end": "2020-12",
+    "description": {
+      "es": "Contribuí al desarrollo y mantenimiento de aplicaciones móviles de comercio electrónico, mejorando la experiencia del usuario y optimizando el rendimiento en diversas plataformas. Colaboré en el desarrollo de aplicaciones de citas médicas con interfaces intuitivas e integración fluida en los sistemas de salud. Diseñé interfaces web y móviles responsivas, garantizando una apariencia atractiva y una funcionalidad consistente en distintos dispositivos y resoluciones.",
+      "en": "E-commerce App Development: Contributed to the creation and maintenance of mobile e-commerce apps, enhancing user experience and optimizing platform performance. Medical Appointment Apps: Collaborated on developing apps for managing medical appointments, ensuring an intuitive interface and seamless integration with existing healthcare systems. Web and Mobile Layout: Designed responsive layouts for websites and mobile apps, ensuring an attractive appearance and consistent functionality across devices and resolutions."
+    }
+  }
+]

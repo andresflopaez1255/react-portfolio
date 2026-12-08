@@ -1,65 +1,76 @@
 export const translations = {
   en: {
-    nav: {
-      expertise: "Stack",
-      history: "Career History",
-      projects: "Projects",
-    },
+    skipLink: "Skip to content",
+    navigation: "Main navigation",
+    language: "Language",
+    nav: { expertise: "Stack", projects: "Projects", history: "Experience" },
     hero: {
-      name: "Andrés Flórez",
-      role: "Software Developer",
+      role: "Software developer",
+      portrait: "Portrait of Andrés Flórez",
+      intro: "I build mobile and web products with React Native, Flutter, and TypeScript.",
+      projects: "Explore projects",
     },
     expertise: {
-      title: "Technical Stack",
+      title: "Tech stack",
       mobile: {
         title: "Mobile development",
-        description:
-          "I have 3+ years of experience in mobile development with Flutter and React Native. I specialize in clean architecture, SOLID principles, and tools like Flutter Bloc, Provider, Redux, and dependency injection. I work with both React Native CLI and Expo, focusing on creating high-quality, scalable, and maintainable mobile apps.",
+        description: "I develop apps for Android and iOS with Flutter and React Native. I use clean architecture, SOLID principles, and state management with Bloc, Provider, and Redux.",
       },
       js: {
-        title: "JavaScript Developer",
-        description:
-          "I have extensive experience in JavaScript with React, Node.js, and TypeScript. I build dynamic web and mobile applications, using tools like Redux, Context API, RESTful APIs, and GraphQL. I focus on creating reusable components and maintaining clean, efficient, and scalable code.",
+        title: "JavaScript development",
+        description: "I build web interfaces and APIs with React, TypeScript, and Node.js. I work with REST and GraphQL and write reusable components.",
       },
     },
-    history: {
-      title: "Career History",
-    },
+    history: { title: "Work experience" },
     projects: {
       title: "Projects",
-      readMore: "read more",
+      intro: "Personal projects and apps I helped build.",
+      more: "More on GitHub",
+      code: "View code",
+      website: "Visit website",
+      screenshots: "View screenshots",
+      cover: "Screenshots",
+      zoom: "Zoom screenshots",
+      demo: "Watch demo",
+      closeMedia: "Close preview",
     },
+    contact: { link: "Contact", title: "Let’s connect", top: "Back to top" },
   },
-
   es: {
-    nav: {
-      expertise: "Stack",
-      history: "Historial Profesional",
-      projects: "Proyectos",
-    },
+    skipLink: "Saltar al contenido",
+    navigation: "Navegación principal",
+    language: "Idioma",
+    nav: { expertise: "Stack", projects: "Proyectos", history: "Experiencia" },
     hero: {
-      name: "Andrés Flórez",
-      role: "Desarrollador de Software",
+      role: "Desarrollador de software",
+      portrait: "Retrato de Andrés Flórez",
+      intro: "Desarrollo productos móviles y web con React Native, Flutter y TypeScript.",
+      projects: "Ver proyectos",
     },
     expertise: {
-      title: "Stack Técnico",
+      title: "Stack técnico",
       mobile: {
         title: "Desarrollo móvil",
-        description:
-          "Tengo más de 3 años de experiencia en desarrollo móvil con Flutter y React Native. Me especializo en arquitectura limpia, principios SOLID y herramientas como Flutter Bloc, Provider, Redux e inyección de dependencias. Trabajo con React Native CLI y Expo, creando aplicaciones móviles de alta calidad, escalables y mantenibles.",
+        description: "Desarrollo apps para Android e iOS con Flutter y React Native. Aplico arquitectura limpia, principios SOLID y gestión de estado con Bloc, Provider y Redux.",
       },
       js: {
-        title: "Desarrollador JavaScript",
-        description:
-          "Tengo amplia experiencia en JavaScript con React, Node.js y TypeScript. Desarrollo aplicaciones web y móviles dinámicas utilizando herramientas como Redux, Context API, APIs RESTful y GraphQL. Me enfoco en crear componentes reutilizables y mantener un código limpio, eficiente y escalable.",
+        title: "Desarrollo JavaScript",
+        description: "Construyo interfaces web y APIs con React, TypeScript y Node.js. Trabajo con REST y GraphQL y escribo componentes reutilizables.",
       },
     },
-    history: {
-      title: "Historial Profesional",
-    },
+    history: { title: "Experiencia profesional" },
     projects: {
       title: "Proyectos",
-      readMore: "leer más",
+      intro: "Proyectos personales y aplicaciones en las que he trabajado.",
+      more: "Más en GitHub",
+      code: "Ver código",
+      website: "Visitar sitio",
+      screenshots: "Ver capturas",
+      cover: "Capturas",
+      zoom: "Ampliar capturas",
+      demo: "Ver demo",
+      closeMedia: "Cerrar vista previa",
     },
+    contact: { link: "Contacto", title: "Hablemos", top: "Volver arriba" },
   },
 };

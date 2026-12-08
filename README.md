@@ -1,86 +1,45 @@
-# Developer Portfolio Template 🚀
+# Portafolio de Andrés Flórez
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+Portafolio en React y TypeScript, disponible en español e inglés.
 
-## What is this?
+## Desarrollo local
 
-This simple portfolio template is designed to showcase your past projects, career history, skill sets, and more.
+Con Node.js 20:
 
-View the [Demo](https://yujisatojr.github.io/react-portfolio-template/).
+```sh
+npm ci
+npm start
+```
 
-**This template is free to use, and no attribution is required.** You can fork or download this repository to customize it for your own use. Please don't forget to leave a ⭐ if you like this portfolio!
+`npm run build` sincroniza los datos públicos de GitHub y genera el sitio estático en `build/`. Si GitHub no responde, el build usa la copia de `src/data/github.json` y el avatar guardado en `public/images/`. Para pedir una actualización explícita y detectar errores de sincronización, ejecuta `npm run sync:github`.
 
-![screenshot](./src/assets//images/screenshot.png)
+## Editar el contenido
 
-## Features
+- **Perfil de GitHub.** La sincronización lee el usuario, la URL del perfil, el avatar y la biografía pública de `andresflopaez1255`. La portada carga el avatar desde GitHub y usa la copia local si la imagen no responde. El nombre profesional y el texto de presentación alternativo se editan en `src/components/Main.tsx` y `src/translations.ts`.
+- **Proyectos.** Elige y ordena los destacados en `src/data/projects.json`. Para conectar un repositorio público de tu cuenta, agrega su nombre exacto en `repository`. El sitio toma de GitHub el enlace, la descripción pública cuando existe, el lenguaje principal para proyectos sin stack declarado y el sitio web si lo configuraste en GitHub. Las descripciones de respaldo están en español e inglés. Los proyectos de cliente pueden usar un enlace de tienda o quedar sin enlace.
+- **Portadas.** Guarda las capturas optimizadas en `public/images/projects/` y actualiza `cover` con la ruta relativa a `public/`.
+- **Experiencia.** Edita los cargos, fechas y textos bilingües en `src/data/experience.json`, en el orden en que se deben mostrar.
 
-✅ Open source (free to use, no attribution required)  
-✅ Responsive design & mobile-friendly  
-✅ Supports both dark and light modes  
-✅ Highly customizable multi-component layout  
-✅ Built with modern technologies (React, TypeScript, JavaScript, and SCSS)  
+Después de cambiar la selección, ejecuta `npm run sync:github` y versiona la copia actualizada junto con cualquier cambio de imágenes. La sincronización usa la API pública de GitHub durante el build, sin credenciales. Los cambios en los datos de repositorios y en la biografía aparecen en el siguiente despliegue. Los cambios de avatar aparecen después de que GitHub actualiza la imagen que sirve.
 
-## Quick Setup
+## Demos de proyectos
 
-1. Ensure you have [Node.js](https://nodejs.org/) installed. Check your installation by running:
+Las portadas se pueden ampliar desde cada tarjeta. Para añadir una grabación, guarda un MP4 en `public/images/projects/demos/` y agrega un objeto `demo` al proyecto con la ruta `video` y los campos bilingües `description` y `captions`. Usa archivos WebVTT para los subtítulos. El reproductor carga el video cuando se abre la demo.
 
-    ```bash
-    node -v
-    ```
+La demo de Recipes App V2 es un extracto de su [grabación original en GitHub](https://github.com/andresflopaez1255/recipes_appv2/blob/main/demo_app.gif).
 
-2. In the project directory, install dependencies:
+## Preparar un repositorio para el portafolio
 
-    ```bash
-    npm install
-    ```
+1. En GitHub, abre el engranaje de **About** y escribe una descripción breve que explique qué hace la aplicación. Usa **Website** para una demo pública o página del proyecto. El portafolio usa esos campos al volver a compilar.
+2. Añade al README de cada app un resumen, el stack, cómo ejecutarla y una sección de capturas. Puedes guardar los archivos en `docs/media/` dentro del repositorio de esa app y enlazarlos con rutas relativas. Por ejemplo:
 
-3. Start the development server:
+   ```markdown
+   ## Vista previa
 
-    ```bash
-    npm start
-    ```
+   ![Inicio y categorías](docs/media/inicio.webp)
+   ![Detalle de una receta](docs/media/detalle.webp)
 
-4. Open [http://localhost:3000](http://localhost:3000) to view the app in the browser.
+   [Ver recorrido de la app](docs/media/demo.mp4)
+   ```
 
-5. Customize the template by navigating to the `/src/components` directory. Modify texts, pictures, and other information as needed.
-
-The page will reload if you make edits, and you will see any lint errors in the console.
-
-If you are interested in creating a mockup image like the ones from the personal projects section, I recommend [Genmoo](https://gemoo.com/tools/browser-mockup-generator/). This website lets you generate sleek looking browser mockups for free.
-
-## Deployment
-
-You can choose your preferred service (e.g., [Netlify](https://www.netlify.com/), [Render](https://render.com/), [Heroku](https://www.heroku.com/)) for deployment. One of the easiest ways to host this portfolio is using GitHub Pages. Follow the instructions below for a production deploy.
-
-1. **Set Up GitHub Repository**
-
-    Create a new repository on GitHub for your portfolio app.
-
-2. **Configure `package.json`**
-
-    Edit the following properties in your `package.json` file:
-
-    ```json
-    {
-        "homepage": "https://yourusername.github.io/your-repo-name",
-        "scripts": {
-            "predeploy": "npm run build",
-            "deploy": "gh-pages -d build",
-            ...
-        }
-    }
-    ```
-
-    Replace `yourusername` with your GitHub username and `your-repo-name` with the name of your GitHub repository.
-
-3. **Deploy to GitHub Pages**
-
-    Run the following command to deploy your app:
-
-    ```bash
-    npm run deploy
-    ```
-
-4. **Access Your Deployed App**
-
-    After successfully deploying, you can access your app at `https://yourusername.github.io/your-repo-name`.
+3. Para mostrar una portada o un video **dentro del portafolio**, usa el campo `cover` o `demo` de `src/data/projects.json` y guarda los archivos en `public/images/projects/`. Actualmente, cada ficha muestra una portada ampliable y admite un video opcional. Las capturas adicionales del README se pueden consultar desde el enlace **Ver código** de la ficha.

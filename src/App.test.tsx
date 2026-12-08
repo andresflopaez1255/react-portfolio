@@ -1,9 +1,26 @@
-import React from 'react';
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { fireEvent, render, screen, within } from "@testing-library/react";
+import App from "./App";
 
-test('renders learn react link', () => {
+test("renders selected projects and career history from the bundled data in both languages", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  const main = within(screen.getByRole("main"));
+  expect(main.getAllByRole("heading", { level: 2 }).map((heading) => heading.textContent)).toEqual([
+    "Stack técnico",
+    "Proyectos",
+    "Experiencia profesional",
+  ]);
+  expect(screen.getByRole("link", { name: "Ver código · TCG Data" })).toHaveAttribute(
+    "href",
+    "https://github.com/andresflopaez1255/PokeTcgData",
+  );
+  expect(screen.getByRole("heading", { name: "YMS" })).toBeInTheDocument();
+  expect(screen.queryByRole("link", { name: "Ver código · YMS" })).not.toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "SoftwareOne" })).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole("button", { name: "English" }));
+
+  expect(screen.getByRole("heading", { name: "Projects" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Work experience" })).toBeInTheDocument();
+  expect(document.documentElement.lang).toBe("en");
 });

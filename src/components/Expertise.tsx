@@ -1,45 +1,30 @@
-import '@fortawesome/free-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faJs } from '@fortawesome/free-brands-svg-icons';
-import { faMobileAndroidAlt } from '@fortawesome/free-solid-svg-icons';
+import CodeIcon from "@mui/icons-material/Code";
+import SmartphoneIcon from "@mui/icons-material/Smartphone";
+import { useLanguage } from "../hooks/useContextLanguage";
 
-import { IconProp } from "@fortawesome/fontawesome-svg-core";
-import '../assets/styles/Expertise.scss';
-import { useLanguage } from '../hooks/useContextLanguage';
+export default function Expertise() {
+  const { t } = useLanguage();
 
+  const areas = [
+    { ...t.expertise.mobile, icon: SmartphoneIcon, tools: ["Flutter", "React Native", "Bloc", "Expo"] },
+    { ...t.expertise.js, icon: CodeIcon, tools: ["TypeScript", "React", "Node.js", "GraphQL"] },
+  ];
 
-
-
-function Expertise() {
-    const {t} = useLanguage()
-    return (
-    <div className="container" id="expertise">
-        <div className="skills-container">
-            <h1>{t.expertise.title}</h1>
-            <div className="skills-grid">
-            <div className="skill">
-            <FontAwesomeIcon icon={faMobileAndroidAlt as IconProp} lightingColor={"#db3030"}  color="#db3030" size="3x" />
-                  <h3>{t.expertise.mobile.title}</h3>
-                  <p>
-                  {t.expertise.mobile.description}
-                  </p>
-                 
-              </div>
-
-                
-
-                <div className="skill">
-                    <FontAwesomeIcon icon={faJs as IconProp} size="3x"/>
-                    <h3>{t.expertise.js.title}</h3>
-                    <p>
-                    {t.expertise.js.description}
-                    </p>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
-    );
+  return (
+    <section className="shell content-section" id="expertise" aria-labelledby="expertise-title">
+      <div className="section-heading"><h2 id="expertise-title">{t.expertise.title}</h2></div>
+      <div className="expertise-grid">
+        {areas.map(({ title, description, icon: Icon, tools }) => (
+          <article className="expertise-card" key={title}>
+            <span className="expertise-icon"><Icon aria-hidden="true" /></span>
+            <h3>{title}</h3>
+            <p>{description}</p>
+            <ul className="tags" aria-label={t.expertise.title}>
+              {tools.map((tool) => <li key={tool}>{tool}</li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
 }
-
-export default Expertise;

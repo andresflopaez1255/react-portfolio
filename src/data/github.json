@@ -1,0 +1,29 @@
+{
+  "profile": {
+    "login": "andresflopaez1255",
+    "url": "https://github.com/andresflopaez1255",
+    "bio": null,
+    "avatar": "images/github-avatar.jpg",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/38162804?v=4"
+  },
+  "repositories": {
+    "PokeTcgData": {
+      "url": "https://github.com/andresflopaez1255/PokeTcgData",
+      "description": null,
+      "language": "Kotlin",
+      "homepage": null
+    },
+    "recipes_appv2": {
+      "url": "https://github.com/andresflopaez1255/recipes_appv2",
+      "description": null,
+      "language": "C++",
+      "homepage": null
+    },
+    "manager_accounts": {
+      "url": "https://github.com/andresflopaez1255/manager_accounts",
+      "description": null,
+      "language": "HTML",
+      "homepage": null
+    }
+  }
+}

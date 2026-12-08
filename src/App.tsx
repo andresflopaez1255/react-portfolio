@@ -1,55 +1,33 @@
-import { useState, useEffect } from "react";
-import {
-  Main,
-  Timeline,
-  Expertise,
-  Project,
-  Navigation,
-  Footer,
-} from "./components";
-import FadeIn from "./components/FadeIn";
-import "./index.scss";
-import { getFirestore } from "firebase/firestore";
-import { FirestoreProvider, useFirebaseApp } from "reactfire";
-import { LanguageProvider } from "./hooks/useContextLanguage";
+import Main from "./components/Main";
+import Timeline from "./components/Timeline";
+import Expertise from "./components/Expertise";
+import Project from "./components/Project";
+import Navigation from "./components/Navigation";
+import Footer from "./components/Footer";
+import { LanguageProvider, useLanguage } from "./hooks/useContextLanguage";
 
-function App() {
-  const firestoreInstance = getFirestore(useFirebaseApp());
-
-  const [mode, setMode] = useState<string>("dark");
-
-  const handleModeChange = () => {
-    if (mode === "dark") {
-      setMode("light");
-    } else {
-      setMode("dark");
-    }
-  };
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
-  }, []);
+function Portfolio() {
+  const { t } = useLanguage();
 
   return (
-    <FirestoreProvider sdk={firestoreInstance}>
-     <LanguageProvider>
-         <div
-        className={`main-container ${
-          mode === "dark" ? "dark-mode" : "light-mode"
-        }`}
-      >
-        <Navigation parentToChild={{ mode }} modeChange={handleModeChange} />
-        <FadeIn transitionDuration={700}>
-          <Main />
-          <Expertise />
-          <Timeline />
-          <Project />
-        </FadeIn>
-        <Footer />
-      </div>
-     </LanguageProvider>
-    </FirestoreProvider>
+    <>
+      <a className="skip-link" href="#main">{t.skipLink}</a>
+      <Navigation />
+      <main id="main" tabIndex={-1}>
+        <Main />
+        <Expertise />
+        <Project />
+        <Timeline />
+      </main>
+      <Footer />
+    </>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <LanguageProvider>
+      <Portfolio />
+    </LanguageProvider>
+  );
+}

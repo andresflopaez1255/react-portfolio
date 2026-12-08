@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, ReactNode } from "react";
+import React, { createContext, useContext, useEffect, useState, ReactNode } from "react";
 import { translations } from "../translations";
 
 type Language = "es" | "en";
@@ -6,7 +6,7 @@ type Language = "es" | "en";
 interface LanguageContextProps {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: typeof translations["en"]; // tipo de las traducciones
+  t: typeof translations["en"];
 }
 
 const LanguageContext = createContext<LanguageContextProps | undefined>(
@@ -15,6 +15,10 @@ const LanguageContext = createContext<LanguageContextProps | undefined>(
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const [language, setLanguage] = useState<Language>("es");
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
 
   const t = translations[language];
 

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "tcg",
+    "title": "TCG Data",
+    "cover": "images/projects/tcg.webp",
+    "stack": [
+      "Kotlin",
+      "Android",
+      "MVVM"
+    ],
+    "description": {
+      "en": "Native Android application developed with Kotlin, focused on exploring Pokémon TCG cards and sets, using technologies such as MVVM, Hilt, Retrofit, LiveData, and Navigation Component.",
+      "es": "Aplicación Android nativa desarrollada con Kotlin, enfocada en la exploración de cartas y sets de Pokemon TCG, utilizando tecnologías como MVVM, Hilt, Retrofit, LiveData y Navigation Component."
+    },
+    "repository": "PokeTcgData"
+  },
+  {
+    "id": "recipes",
+    "title": "Recipes App V2",
+    "cover": "images/projects/recipes.webp",
+    "stack": [
+      "Flutter",
+      "Riverpod",
+      "SQLite"
+    ],
+    "description": {
+      "es": "Aplicación móvil de recetas desarrollada en Flutter, con gestión de estado optimizada mediante Riverpod, almacenamiento offline en SQLite y conexión a la API de TheMealDB para acceder a una amplia base de recetas internacionales.",
+      "en": "Recipe mobile app developed in Flutter, featuring optimized state management with Riverpod, offline storage using SQLite, and integration with TheMealDB API to access a wide collection of international recipes."
+    },
+    "repository": "recipes_appv2",
+    "demo": {
+      "video": "images/projects/demos/recipes.mp4",
+      "captions": {
+        "es": "images/projects/demos/recipes.es.vtt",
+        "en": "images/projects/demos/recipes.en.vtt"
+      },
+      "description": {
+        "es": "Recorrido por el inicio, el detalle de una receta y las secciones de categorías y favoritos.",
+        "en": "A walkthrough of the home screen, recipe details, categories, and favorites."
+      }
+    }
+  },
+  {
+    "id": "ccb",
+    "title": "CCB App",
+    "cover": "images/projects/ccb.webp",
+    "stack": [
+      "Flutter",
+      "Flutter Bloc",
+      "Firebase"
+    ],
+    "description": {
+      "en": "Mobile app developed for the CCB company by SoftwareOne, where I worked for nearly 2 years and actively contributed to its development using Flutter, Firebase, and Flutter Bloc.",
+      "es": "App para la empresa CCB creada por SoftwareOne, la cual fue una empresa donde trabajé por casi 2 años y participé activamente en su desarrollo usando Flutter, Firebase, Flutter Bloc."
+    },
+    "store": "https://play.google.com/store/apps/details?id=io.ionic.ccbqa&hl=es_CO&gl=US"
+  },
+  {
+    "id": "yms",
+    "title": "YMS",
+    "cover": "images/projects/yms.webp",
+    "stack": [
+      "React Native",
+      "SOLID"
+    ],
+    "description": {
+      "es": "Proyecto móvil desarrollado en React Native tanto aplicación de cliente como operador, utilizando manejadores de estado, arquitecturas limpias y principios SOLID.",
+      "en": "Mobile project developed in React Native, including both client and operator applications, implementing state management, clean architectures, and SOLID principles"
+    }
+  },
+  {
+    "id": "eliane",
+    "title": "Eliane App",
+    "cover": "images/projects/eliane.webp",
+    "stack": [
+      "Flutter",
+      "Flutter Bloc"
+    ],
+    "description": {
+      "en": "App built with Flutter, designed for managing Netflix profiles, using libraries such as Flutter Bloc, Shared Preferences, and Clean Architecture.",
+      "es": "Aplicación desarrollada con Flutter, enfocada en la gestión de perfiles de Netflix, utilizando librerías como Flutter Bloc, Shared Preferences y Clean Architecture"
+    },
+    "repository": "manager_accounts"
+  }
+]
