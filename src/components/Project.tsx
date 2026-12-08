@@ -103,7 +103,7 @@ export default function Project() {
         </a>
       </div>
       <div className="project-grid">
-        {projects.map(({ id, title, repo, store, description, cover, stack, demo }) => (
+        {projects.map(({ id, title, repo, store, description, cover, stack, demo, interactiveDemoUrl }) => (
           <article className="project-card" key={id}>
             <button
               className="project-cover-button"
@@ -121,8 +121,19 @@ export default function Project() {
               </ul>
               <h3>{title}</h3>
               <p>{repo?.description || description[language]}</p>
-              {(repo || store || demo) && (
+              {(repo || store || demo || interactiveDemoUrl) && (
                 <div className="project-links">
+                  {interactiveDemoUrl && (
+                    <a
+                      className="text-link"
+                      href={interactiveDemoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={`${t.projects.tryApp} · ${title}`}
+                    >
+                      {t.projects.tryApp}<NorthEastIcon aria-hidden="true" />
+                    </a>
+                  )}
                   {demo && (
                     <button
                       type="button"

@@ -28,6 +28,7 @@ type SelectedProject = {
   repository?: string;
   store?: string;
   demo?: ProjectDemo;
+  interactiveDemoUrl?: string;
 };
 
 const curatedProjects: SelectedProject[] = selection;

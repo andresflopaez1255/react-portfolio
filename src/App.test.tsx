@@ -14,12 +14,17 @@ test("renders selected projects and career history from the bundled data in both
     "href",
     "https://github.com/andresflopaez1255/PokeTcgData",
   );
+  expect(screen.getByRole("link", { name: "Probar app · TCG Data" })).toHaveAttribute(
+    "href",
+    "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa",
+  );
   expect(screen.getByRole("heading", { name: "YMS" })).toBeInTheDocument();
   expect(screen.queryByRole("link", { name: "Ver código · YMS" })).not.toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "SoftwareOne" })).toBeInTheDocument();
 
   fireEvent.click(screen.getByRole("button", { name: "English" }));
 
+  expect(screen.getByRole("link", { name: "Try app · TCG Data" })).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "Projects" })).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "Work experience" })).toBeInTheDocument();
   expect(document.documentElement.lang).toBe("en");
