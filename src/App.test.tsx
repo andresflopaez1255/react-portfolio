@@ -19,6 +19,10 @@ test("renders selected projects and career history from the bundled data in both
     "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa?autoplay=true",
   );
   expect(screen.getByRole("heading", { name: "YMS" })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: "Google Play · YMS" })).toHaveAttribute(
+    "href",
+    "https://play.google.com/store/apps/details?id=com.yms.appclient&hl=es_CO",
+  );
   expect(screen.queryByRole("link", { name: "Ver código · YMS" })).not.toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "SoftwareOne" })).toBeInTheDocument();
 

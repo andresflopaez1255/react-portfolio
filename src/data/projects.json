@@ -67,7 +67,8 @@
     "description": {
       "es": "Proyecto móvil desarrollado en React Native tanto aplicación de cliente como operador, utilizando manejadores de estado, arquitecturas limpias y principios SOLID.",
       "en": "Mobile project developed in React Native, including both client and operator applications, implementing state management, clean architectures, and SOLID principles"
-    }
+    },
+    "store": "https://play.google.com/store/apps/details?id=com.yms.appclient&hl=es_CO"
   },
   {
     "id": "eliane",
