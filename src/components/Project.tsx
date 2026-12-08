@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import CloseIcon from "@mui/icons-material/Close";
+import GitHubIcon from "@mui/icons-material/GitHub";
 import NorthEastIcon from "@mui/icons-material/NorthEast";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
+import ShopOutlinedIcon from "@mui/icons-material/ShopOutlined";
 import ZoomInIcon from "@mui/icons-material/ZoomIn";
 import ZoomOutIcon from "@mui/icons-material/ZoomOut";
 import ZoomOutMapIcon from "@mui/icons-material/ZoomOutMap";
@@ -129,9 +131,9 @@ export default function Project() {
                       href={interactiveDemoUrl}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`${t.projects.tryApp} · ${title}`}
+                      aria-label={`${t.projects.demo} · ${title}`}
                     >
-                      {t.projects.tryApp}<NorthEastIcon aria-hidden="true" />
+                      <PlayCircleOutlineIcon aria-hidden="true" />{t.projects.demo}
                     </a>
                   )}
                   {demo && (
@@ -145,9 +147,9 @@ export default function Project() {
                       <PlayCircleOutlineIcon aria-hidden="true" />{t.projects.demo}
                     </button>
                   )}
-                  {repo && <a className="text-link" href={repo.url} aria-label={`${t.projects.code} · ${title}`}>{t.projects.code}<NorthEastIcon aria-hidden="true" /></a>}
+                  {repo && <a className="text-link" href={repo.url} aria-label={`${t.projects.code} · ${title}`}><GitHubIcon aria-hidden="true" />{t.projects.code}</a>}
                   {repo?.homepage && <a className="text-link" href={repo.homepage} aria-label={`${t.projects.website} · ${title}`}>{t.projects.website}<NorthEastIcon aria-hidden="true" /></a>}
-                  {store && <a className="text-link" href={store} aria-label={`Google Play · ${title}`}>Google Play<NorthEastIcon aria-hidden="true" /></a>}
+                  {store && <a className="text-link" href={store} aria-label={`Google Play · ${title}`}><ShopOutlinedIcon aria-hidden="true" />Google Play</a>}
                 </div>
               )}
             </div>

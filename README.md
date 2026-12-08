@@ -28,7 +28,7 @@ Las portadas se pueden ampliar desde cada tarjeta. Para añadir una grabación, 
 
 La demo de Recipes App V2 es un extracto de su [grabación original en GitHub](https://github.com/andresflopaez1255/recipes_appv2/blob/main/demo_app.gif).
 
-Para una demo interactiva, guarda el enlace público de Appetize en `interactiveDemoUrl` dentro del proyecto. La ficha muestra **Probar app** y abre el emulador en una pestaña aparte.
+Para una demo interactiva, guarda el enlace público de Appetize en `interactiveDemoUrl` dentro del proyecto. La ficha muestra **Ver demo** y abre el emulador en una pestaña aparte.
 
 ## Preparar un repositorio para el portafolio
 
