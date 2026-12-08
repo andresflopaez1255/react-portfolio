@@ -13,7 +13,7 @@
       "es": "Aplicación Android nativa desarrollada con Kotlin, enfocada en la exploración de cartas y sets de Pokemon TCG, utilizando tecnologías como MVVM, Hilt, Retrofit, LiveData y Navigation Component."
     },
     "repository": "PokeTcgData",
-    "interactiveDemoUrl": "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa"
+    "interactiveDemoUrl": "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa?autoplay=true"
   },
   {
     "id": "recipes",

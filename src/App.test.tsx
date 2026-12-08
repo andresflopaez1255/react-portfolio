@@ -16,7 +16,7 @@ test("renders selected projects and career history from the bundled data in both
   );
   expect(screen.getByRole("link", { name: "Probar app · TCG Data" })).toHaveAttribute(
     "href",
-    "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa",
+    "https://appetize.io/app/b_ju7kn3mhq4d7xmte6bjedpreaa?autoplay=true",
   );
   expect(screen.getByRole("heading", { name: "YMS" })).toBeInTheDocument();
   expect(screen.queryByRole("link", { name: "Ver código · YMS" })).not.toBeInTheDocument();
