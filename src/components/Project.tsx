@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import CloseIcon from "@mui/icons-material/Close";
 import GitHubIcon from "@mui/icons-material/GitHub";
+import LanguageIcon from "@mui/icons-material/Language";
 import NorthEastIcon from "@mui/icons-material/NorthEast";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
 import ShopOutlinedIcon from "@mui/icons-material/ShopOutlined";
@@ -155,7 +156,7 @@ export default function Project() {
                     </button>
                   )}
                   {repo && <a className="text-link" href={repo.url} aria-label={`${t.projects.code} · ${title}`}><GitHubIcon aria-hidden="true" />{t.projects.code}</a>}
-                  {website && <a className="text-link" href={website} aria-label={`${t.projects.website} · ${title}`}>{t.projects.website}<NorthEastIcon aria-hidden="true" /></a>}
+                  {website && <a className="text-link" href={website} aria-label={`${t.projects.website} · ${title}`}><LanguageIcon aria-hidden="true" />{t.projects.website}</a>}
                   {store && <a className="text-link" href={store} aria-label={`Google Play · ${title}`}><ShopOutlinedIcon aria-hidden="true" />Google Play</a>}
                 </div>
               )}
