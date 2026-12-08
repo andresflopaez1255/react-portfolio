@@ -16,7 +16,7 @@ npm start
 ## Editar el contenido
 
 - **Perfil de GitHub.** La sincronización lee el usuario, la URL del perfil, el avatar y la biografía pública de `andresflopaez1255`. La portada carga el avatar desde GitHub y usa la copia local si la imagen no responde. El nombre profesional y el texto de presentación alternativo se editan en `src/components/Main.tsx` y `src/translations.ts`.
-- **Proyectos.** Elige y ordena los destacados en `src/data/projects.json`. Para conectar un repositorio público de tu cuenta, agrega su nombre exacto en `repository`. El sitio toma de GitHub el enlace, la descripción pública cuando existe, el lenguaje principal para proyectos sin stack declarado y el sitio web si lo configuraste en GitHub. Las descripciones de respaldo están en español e inglés. Los proyectos de cliente pueden usar un enlace de tienda o quedar sin enlace.
+- **Proyectos.** Elige y ordena los destacados en `src/data/projects.json`. Para conectar un repositorio público de tu cuenta, agrega su nombre exacto en `repository`. El sitio toma de GitHub el enlace, la descripción pública cuando existe, el lenguaje principal para proyectos sin stack declarado y el sitio web si lo configuraste en GitHub. Las descripciones de respaldo están en español e inglés. Si el código es privado y el proyecto tiene un sitio público, usa `website` sin agregar `repository`. Los proyectos de cliente pueden usar un enlace de tienda o quedar sin enlace.
 - **Portadas.** Guarda las capturas optimizadas en `public/images/projects/` y actualiza `cover` con la ruta relativa a `public/`.
 - **Experiencia.** Edita los cargos, fechas y textos bilingües en `src/data/experience.json`, en el orden en que se deben mostrar.
 

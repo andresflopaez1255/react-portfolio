@@ -10,6 +10,11 @@ test("renders selected projects and career history from the bundled data in both
     "Proyectos",
     "Experiencia profesional",
   ]);
+  expect(screen.getByRole("link", { name: "Visitar sitio · AnimeCraft" })).toHaveAttribute(
+    "href",
+    "https://animecraft.lat/",
+  );
+  expect(screen.queryByRole("link", { name: "Ver código · AnimeCraft" })).not.toBeInTheDocument();
   expect(screen.getByRole("link", { name: "Ver código · TCG Data" })).toHaveAttribute(
     "href",
     "https://github.com/andresflopaez1255/PokeTcgData",

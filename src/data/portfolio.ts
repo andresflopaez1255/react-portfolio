@@ -27,6 +27,7 @@ type SelectedProject = {
   stack: string[];
   repository?: string;
   store?: string;
+  website?: string;
   demo?: ProjectDemo;
   interactiveDemoUrl?: string;
 };
@@ -34,10 +35,10 @@ type SelectedProject = {
 const curatedProjects: SelectedProject[] = selection;
 const repositories: Partial<Record<string, Repository>> = github.repositories;
 
-export const projects = curatedProjects.map(({ repository, ...project }) => ({
-  ...project,
-  repo: repository ? repositories[repository] : undefined,
-}));
+export const projects = curatedProjects.map(({ repository, ...project }) => {
+  const repo = repository ? repositories[repository] : undefined;
+  return { ...project, repo, website: project.website || repo?.homepage };
+});
 
 export function publicAsset(path: string) {
   return `${process.env.PUBLIC_URL}/${path}`;

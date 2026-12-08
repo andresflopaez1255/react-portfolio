@@ -1,5 +1,23 @@
 [
   {
+    "id": "animecraft",
+    "title": "AnimeCraft",
+    "cover": "images/projects/animecraft.webp",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Express",
+      "GraphQL"
+    ],
+    "description": {
+      "es": "Aplicación web para explorar series y temporadas, guardar favoritos y retomar la reproducción. Desarrollé la interfaz y una API propia conectada a AniList con asistencia de IA.",
+      "en": "A web app for exploring anime series and seasons, saving favorites, and resuming playback. I built the interface and an API connected to AniList with AI assistance."
+    },
+    "website": "https://animecraft.lat/"
+  },
+  {
     "id": "tcg",
     "title": "TCG Data",
     "cover": "images/projects/tcg.webp",

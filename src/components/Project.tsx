@@ -105,7 +105,7 @@ export default function Project() {
         </a>
       </div>
       <div className="project-grid">
-        {projects.map(({ id, title, repo, store, description, cover, stack, demo, interactiveDemoUrl }) => (
+        {projects.map(({ id, title, repo, store, website, description, cover, stack, demo, interactiveDemoUrl }) => (
           <article className="project-card" key={id}>
             <button
               className="project-cover-button"
@@ -123,7 +123,7 @@ export default function Project() {
               </ul>
               <h3>{title}</h3>
               <p>{repo?.description || description[language]}</p>
-              {(repo || store || demo || interactiveDemoUrl) && (
+              {(repo || store || website || demo || interactiveDemoUrl) && (
                 <div className="project-links">
                   {interactiveDemoUrl && (
                     <a
@@ -148,7 +148,7 @@ export default function Project() {
                     </button>
                   )}
                   {repo && <a className="text-link" href={repo.url} aria-label={`${t.projects.code} · ${title}`}><GitHubIcon aria-hidden="true" />{t.projects.code}</a>}
-                  {repo?.homepage && <a className="text-link" href={repo.homepage} aria-label={`${t.projects.website} · ${title}`}>{t.projects.website}<NorthEastIcon aria-hidden="true" /></a>}
+                  {website && <a className="text-link" href={website} aria-label={`${t.projects.website} · ${title}`}>{t.projects.website}<NorthEastIcon aria-hidden="true" /></a>}
                   {store && <a className="text-link" href={store} aria-label={`Google Play · ${title}`}><ShopOutlinedIcon aria-hidden="true" />Google Play</a>}
                 </div>
               )}
