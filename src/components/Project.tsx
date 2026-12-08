@@ -105,7 +105,7 @@ export default function Project() {
         </a>
       </div>
       <div className="project-grid">
-        {projects.map(({ id, title, repo, store, website, description, cover, stack, demo, interactiveDemoUrl }) => (
+        {projects.map(({ id, title, repo, store, website, description, cover, coverSize, stack, demo, interactiveDemoUrl }) => (
           <article className="project-card" key={id}>
             <button
               className="project-cover-button"
@@ -114,7 +114,14 @@ export default function Project() {
               aria-haspopup="dialog"
               onClick={(event) => openMedia({ title, cover }, event.currentTarget)}
             >
-              <img className="project-cover" src={publicAsset(cover)} alt="" width="1160" height="764" loading="lazy" />
+              <img
+                className="project-cover"
+                src={publicAsset(cover)}
+                alt=""
+                width={coverSize?.width ?? 1160}
+                height={coverSize?.height ?? 764}
+                loading="lazy"
+              />
               <span className="project-zoom"><ZoomOutMapIcon aria-hidden="true" />{t.projects.screenshots}</span>
             </button>
             <div className="project-content">

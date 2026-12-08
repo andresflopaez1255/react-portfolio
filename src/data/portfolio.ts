@@ -23,6 +23,7 @@ type SelectedProject = {
   id: string;
   title: string;
   cover: string;
+  coverSize?: { width: number; height: number };
   description: Localized;
   stack: string[];
   repository?: string;
